@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" fill="none">
+  <title>A stylized spiral galaxy, satellite galaxies, and orbital streams above the bay</title>
+  <defs>
+    <radialGradient id="sky-wash" cx="56%" cy="32%" r="44%">
+      <stop offset="0%" stop-color="#c9daf6" stop-opacity=".42"/>
+      <stop offset="55%" stop-color="#dce7fa" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#fcfcfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8e3" stop-opacity=".95"/>
+      <stop offset="32%" stop-color="#e5ecfb" stop-opacity=".75"/>
+      <stop offset="68%" stop-color="#8baae0" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#8baae0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sat-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4e74c2" stop-opacity=".42"/>
+      <stop offset="50%" stop-color="#8baae0" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#8baae0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arm-grad-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2047ad" stop-opacity=".72"/>
+      <stop offset="65%" stop-color="#5d83cb" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#9cb7e5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arm-grad-b" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2047ad" stop-opacity=".72"/>
+      <stop offset="65%" stop-color="#5d83cb" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#9cb7e5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle atmospheric sky glow -->
+  <ellipse cx="395" cy="175" rx="295" ry="175" fill="url(#sky-wash)"/>
+
+  <!-- Schematic dark matter halo / virial contours (clean architectural hairlines) -->
+  <g stroke="#6c8cc9" stroke-opacity=".22" stroke-width="1" fill="none">
+    <ellipse cx="408" cy="168" rx="198" ry="118" transform="rotate(-14 408 168)" stroke-dasharray="3 6"/>
+    <ellipse cx="408" cy="168" rx="142" ry="82" transform="rotate(-14 408 168)"/>
+  </g>
+
+  <!-- Delicate tidal stream & satellite orbital arcs -->
+  <g stroke="#4b71be" stroke-linecap="round" fill="none">
+    <path d="M238 118 C292 66 418 58 518 112" stroke-width="1.1" stroke-opacity=".34" stroke-dasharray="4 5"/>
+    <path d="M266 226 C356 274 494 268 566 196" stroke-width="1.15" stroke-opacity=".32"/>
+    <path d="M518 112 C568 140 582 174 566 196" stroke-width="1" stroke-opacity=".22" stroke-dasharray="2 5"/>
+  </g>
+
+  <!-- Central Milky Way-like spiral galaxy (clean, editorial vector geometry) -->
+  <g transform="translate(408 168) rotate(-18)">
+    <!-- Soft outer disk halo -->
+    <ellipse cx="0" cy="0" rx="116" ry="38" fill="url(#core-glow)"/>
+    <ellipse cx="0" cy="0" rx="86" ry="26" stroke="#7c9cd6" stroke-opacity=".28" stroke-width="1"/>
+    <ellipse cx="0" cy="0" rx="58" ry="17" stroke="#5378c4" stroke-opacity=".34" stroke-width="1.1"/>
+
+    <!-- Primary sweeping spiral arms -->
+    <path d="M-8 1 C-14 -14 14 -24 52 -19 C88 -14 118 2 128 16" stroke="url(#arm-grad-a)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M8 -1 C14 14 -14 24 -52 19 C-88 14 -118 -2 -128 -16" stroke="url(#arm-grad-b)" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- Secondary delicate inner arms -->
+    <path d="M-5 -2 C4 -12 36 -14 68 -6 C92 0 106 9 112 16" stroke="#3057b3" stroke-opacity=".46" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M5 2 C-4 12 -36 14 -68 6 C-92 0 -106 -9 -112 -16" stroke="#3057b3" stroke-opacity=".46" stroke-width="1.35" stroke-linecap="round"/>
+
+    <!-- Fine outer trailing wisps -->
+    <path d="M-24 -8 C12 -26 68 -26 108 -6" stroke="#85a4dc" stroke-opacity=".38" stroke-width="1" stroke-linecap="round"/>
+    <path d="M24 8 C-12 26 -68 26 -108 6" stroke="#85a4dc" stroke-opacity=".38" stroke-width="1" stroke-linecap="round"/>
+
+    <!-- Luminous bulge & crisp core -->
+    <ellipse cx="0" cy="0" rx="22" ry="8.5" fill="#fffaf0" fill-opacity=".92"/>
+    <ellipse cx="0" cy="0" rx="11" ry="4.5" fill="#2047ad" fill-opacity=".18"/>
+    <circle cx="0" cy="0" r="2.8" fill="#1b3a8a"/>
+    <circle cx="0" cy="0" r="1.2" fill="#fffdf5"/>
+  </g>
+
+  <!-- Three dwarf satellite galaxies (clean halo + subtle star core) -->
+  <!-- Satellite 1 (upper left, e.g., LMC-like) -->
+  <g transform="translate(242 115) rotate(-14)">
+    <ellipse cx="0" cy="0" rx="22" ry="13" fill="url(#sat-glow)"/>
+    <ellipse cx="0" cy="0" rx="11" ry="6" stroke="#486eb9" stroke-opacity=".45" stroke-width="1"/>
+    <circle cx="0" cy="0" r="2.2" fill="#2047ad"/>
+    <circle cx="-5.5" cy="1.8" r="1" fill="#5e82c8"/>
+    <circle cx="5.2" cy="-1.4" r=".9" fill="#5e82c8"/>
+  </g>
+
+  <!-- Satellite 2 (right, along stream) -->
+  <g transform="translate(556 199) rotate(22)">
+    <ellipse cx="0" cy="0" rx="16" ry="10" fill="url(#sat-glow)"/>
+    <ellipse cx="0" cy="0" rx="7.5" ry="4.5" stroke="#486eb9" stroke-opacity=".42" stroke-width="1"/>
+    <circle cx="0" cy="0" r="1.8" fill="#2047ad"/>
+    <circle cx="4" cy="-1" r=".85" fill="#6f92d2"/>
+  </g>
+
+  <!-- Satellite 3 (upper right, ultra-faint dwarf) -->
+  <g transform="translate(514 110) rotate(-8)">
+    <ellipse cx="0" cy="0" rx="13" ry="8" fill="url(#sat-glow)"/>
+    <circle cx="0" cy="0" r="1.6" fill="#2047ad" fill-opacity=".85"/>
+    <circle cx="-3.8" cy="-1.2" r=".8" fill="#6f92d2"/>
+    <circle cx="3.2" cy="1.6" r=".75" fill="#6f92d2"/>
+  </g>
+
+  <!-- Crisp, restrained starfield & a few 4-point star glints -->
+  <g fill="#25499e">
+    <!-- Subtle 4-point accent stars -->
+    <path d="M168 82 L169.2 86.8 L174 88 L169.2 89.2 L168 94 L166.8 89.2 L162 88 L166.8 86.8 Z" fill-opacity=".55"/>
+    <path d="M598 92 L599 95.5 L602.5 96.5 L599 97.5 L598 101 L597 97.5 L593.5 96.5 L597 95.5 Z" fill-opacity=".5"/>
+    <path d="M326 248 L326.9 251.1 L330 252 L326.9 252.9 L326 256 L325.1 252.9 L322 252 L325.1 251.1 Z" fill-opacity=".45"/>
+
+    <!-- Pinpoint background stars -->
+    <circle cx="118" cy="138" r="1.3" fill-opacity=".48"/>
+    <circle cx="144" cy="182" r="1" fill-opacity=".38"/>
+    <circle cx="192" cy="156" r="1.4" fill-opacity=".55"/>
+    <circle cx="215" cy="76" r="1.1" fill-opacity=".42"/>
+    <circle cx="274" cy="64" r="1.3" fill-opacity=".5"/>
+    <circle cx="308" cy="96" r="1" fill-opacity=".4"/>
+    <circle cx="348" cy="54" r="1.4" fill-opacity=".52"/>
+    <circle cx="446" cy="58" r="1.2" fill-opacity=".46"/>
+    <circle cx="484" cy="78" r="1" fill-opacity=".38"/>
+    <circle cx="562" cy="72" r="1.3" fill-opacity=".48"/>
+    <circle cx="628" cy="136" r="1.2" fill-opacity=".44"/>
+    <circle cx="614" cy="186" r="1.4" fill-opacity=".5"/>
+    <circle cx="644" cy="228" r="1" fill-opacity=".36"/>
+    <circle cx="586" cy="248" r="1.2" fill-opacity=".44"/>
+    <circle cx="468" cy="242" r="1.3" fill-opacity=".48"/>
+    <circle cx="378" cy="264" r="1.1" fill-opacity=".4"/>
+    <circle cx="272" cy="212" r="1.2" fill-opacity=".45"/>
+    <circle cx="222" cy="196" r=".95" fill-opacity=".35"/>
+    <circle cx="132" cy="236" r="1.1" fill-opacity=".36"/>
+    <circle cx="98" cy="198" r=".9" fill-opacity=".32"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bay Area Local Universe Meeting//Annual Meeting//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:45c2dec0-1c72-4b74-9d64-8e40fedca1b3
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Bay Area Local Universe Meeting
+LOCATION:Stanford University
+DESCRIPTION:One-day discussion-focused workshop on nearby galaxies. By invitation only. Contact: jiaxuanl@stanford.edu
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

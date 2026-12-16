@@ -1,0 +1,315 @@
+:root {
+  --ink: #141923;
+  --text: #2c3340;
+  --muted: #5b6472;
+  --link: #1a4d96;
+  --link-hover: #0e336b;
+  --rule: #e2e6ec;
+  --serif: Charter, "Iowan Old Style", "Bitstream Charter", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font: 100%/1.65 var(--sans);
+  color: var(--text);
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+
+body {
+  width: min(90%, 60rem);
+  margin: 0 auto;
+  padding-block: clamp(2rem, 4.2vw, 3.5rem) 3.5rem;
+}
+
+h1, h2, h3, p, ul { margin: 0 }
+
+a {
+  color: var(--link);
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(26, 77, 150, .35);
+}
+a:hover {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+}
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: .22rem;
+  border-radius: 2px;
+}
+
+.skip {
+  position: absolute;
+  top: -10em;
+  background: #ffffff;
+  padding: .4em .7em;
+}
+.skip:focus { top: .4em }
+
+/* Header */
+h1, h2 {
+  font-family: var(--serif);
+  color: var(--ink);
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 4.1vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -.018em;
+  text-wrap: balance;
+}
+h1 span { display: inline-block }
+
+.when {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .3rem 1.5rem;
+  margin-top: .85rem;
+  font-size: 1.0625rem;
+  color: var(--text);
+}
+.when time, strong, th, h3 {
+  font-weight: 600;
+  color: var(--ink);
+}
+.when small, .affiliation, .committees span {
+  color: var(--muted);
+  font-size: .95rem;
+  font-weight: 400;
+}
+
+nav {
+  display: flex;
+  align-items: baseline;
+  gap: .35rem clamp(1rem, 2.4vw, 1.85rem);
+  flex-wrap: wrap;
+  font-size: .96rem;
+  margin-top: 1.25rem;
+  padding-bottom: .9rem;
+  border-bottom: 1px solid var(--rule);
+}
+nav a {
+  text-decoration: none;
+  padding-block: .2rem;
+}
+nav a:hover { text-decoration: underline }
+.calendar {
+  margin-left: auto;
+  text-decoration: underline;
+}
+
+/* Main reading typography: single cohesive sans-serif for body, headings, and tables */
+main {
+  font: 1.03125rem/1.68 var(--sans);
+  color: var(--text);
+}
+p { text-wrap: pretty }
+p + p { margin-top: .95em }
+
+/* Hero / About */
+#about {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(1.75rem, 3.8vw, 3rem);
+  align-items: center;
+  padding-block: clamp(1.85rem, 3.5vw, 2.75rem);
+}
+.welcome { max-width: 34rem }
+.welcome .invitation {
+  margin-bottom: 1.35rem;
+  padding: .1rem 0 .15rem 1.15rem;
+  border-left: 2.5px solid #c8442c;
+  font: 1.28rem/1.45 var(--serif);
+  color: var(--text);
+  text-wrap: balance;
+}
+.invitation span {
+  display: block;
+  margin-bottom: .18rem;
+  color: var(--ink);
+  font-size: 1.22em;
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -.015em;
+}
+.welcome .rsvp a { font-weight: 600; text-decoration-color: currentColor; white-space: nowrap }
+.welcome .rsvp {
+  margin-top: 1.15rem;
+  font-size: .98rem;
+  color: var(--text);
+}
+
+.illustration {
+  position: relative;
+  width: 100%;
+  max-width: 30rem;
+  justify-self: end;
+  pointer-events: none;
+}
+.illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+#galaxy {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: auto;
+}
+
+/* Sections */
+section {
+  display: grid;
+  grid-template-columns: 14.5rem minmax(0, 1fr);
+  column-gap: 2.5rem;
+  align-items: start;
+  padding-top: 2.35rem;
+  margin-top: 2.35rem;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 1.5rem;
+}
+#topics { margin-top: 0 }
+
+.content {
+  min-width: 0;
+  max-width: 39rem;
+}
+
+h2 {
+  font-size: 1.38rem;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+}
+
+h3 {
+  font: 600 1.08rem/1.4 var(--sans);
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+article + article {
+  margin-top: 1.65rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid #eef1f5;
+}
+article p { margin-top: .4rem }
+
+/* Tables */
+table {
+  width: 100%;
+  font: .98rem/1.55 var(--sans);
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  margin-block: 1.25rem;
+}
+thead th {
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding-bottom: .5rem;
+}
+th, td {
+  vertical-align: top;
+  padding: .65rem 0;
+}
+th:first-child, td:first-child { padding-right: 1.5rem }
+tr + tr, thead + tbody { border-top: 1px solid var(--rule) }
+
+.format td:first-child {
+  white-space: nowrap;
+  width: 7.5rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.groups { margin-bottom: 0 }
+.groups th { width: 38% }
+
+/* Committees */
+.committees {
+  font: .98rem/1.6 var(--sans);
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.75rem 2.25rem;
+}
+.committees h3 { font-size: 1.02rem }
+.committees ul {
+  list-style: none;
+  padding: 0;
+  margin-top: .55rem;
+}
+.committees li + li { margin-top: .25rem }
+.affiliation { margin-top: .45rem }
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.25rem;
+  font-size: .92rem;
+}
+
+/* Tablet */
+@media (max-width: 56rem) {
+  body { width: min(90%, 44rem) }
+  #about {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-block: 1.75rem 2rem;
+  }
+  .welcome { max-width: 39rem }
+  .illustration {
+    max-width: 26rem;
+    justify-self: center;
+  }
+  section {
+    grid-template-columns: 1fr;
+    gap: .95rem;
+    padding-top: 2rem;
+    margin-top: 2rem;
+  }
+  nav { font-size: .95rem }
+}
+
+/* Mobile */
+@media (max-width: 38rem) {
+  body { width: 90%; padding-block: 1.75rem 2.5rem }
+  h1 { font-size: clamp(1.75rem, 7.5vw, 2.3rem); text-wrap: wrap }
+  .welcome .invitation { font-size: 1.18rem; padding: .1rem 0 .1rem .95rem }
+  .invitation span { font-size: 1.18em }
+  .when { display: block; font-size: 1rem; margin-top: .7rem }
+  .when time { display: block; margin-bottom: .15rem }
+  nav { margin-top: 1rem; gap: .25rem 1.1rem }
+  .calendar { margin-left: 0 }
+  .committees { grid-template-columns: 1fr; gap: 1.35rem }
+  .groups th, .groups td { display: block; width: 100%; padding: 0 }
+  .groups th { padding-top: .65rem }
+  .groups td { padding-bottom: .65rem }
+  .format td:first-child { width: 6.2rem }
+  th:first-child, td:first-child { padding-right: 1rem }
+  #contact a { overflow-wrap: anywhere }
+}
+
+@media print {
+  body { width: auto; max-width: none; padding: 0 }
+  nav, footer, .skip { display: none }
+  .welcome .invitation { font-size: 12.5pt; padding: 0 0 0 .8rem; break-inside: avoid }
+  h1 { font-size: 24pt }
+  main, table, .when, .welcome p:last-child, .committees, .committees span, .affiliation { font-size: 10.5pt }
+  #about { grid-template-columns: 1.3fr 1fr; padding-block: 1rem }
+  section { display: block; padding-top: 1rem; margin-top: 1rem }
+  h2 { font-size: 15pt; margin-bottom: .5rem; break-after: avoid }
+  h3 { font-size: 11pt }
+  article + article { margin-top: .9rem; padding-top: .8rem }
+  article, table, #organizers, #contact { break-inside: avoid }
+}
