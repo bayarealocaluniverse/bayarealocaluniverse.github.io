@@ -229,8 +229,12 @@ tr + tr, thead + tbody { border-top: 1px solid var(--rule) }
   font-weight: 600;
   color: var(--ink);
 }
-.groups { margin-bottom: 0 }
+.groups, .logistics { margin-top: 0; margin-bottom: 0 }
+.groups { margin-top: 1.1rem }
 .groups th { width: 38% }
+.logistics th { width: 24% }
+.logistics tr:first-child th, .logistics tr:first-child td { padding-top: .15rem }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em }
 
 /* Committees */
 .committees {
@@ -292,9 +296,9 @@ footer {
   nav { margin-top: 1rem; gap: .25rem 1.1rem }
   .calendar { margin-left: 0 }
   .committees { grid-template-columns: 1fr; gap: 1.35rem }
-  .groups th, .groups td { display: block; width: 100%; padding: 0 }
-  .groups th { padding-top: .65rem }
-  .groups td { padding-bottom: .65rem }
+  .groups th, .groups td, .logistics th, .logistics td { display: block; width: 100%; padding: 0 }
+  .groups th, .logistics th { padding-top: .65rem }
+  .groups td, .logistics td { padding-bottom: .65rem }
   .format td:first-child { width: 6.2rem }
   th:first-child, td:first-child { padding-right: 1rem }
   #contact a { overflow-wrap: anywhere }
